@@ -1,4 +1,4 @@
-# checksums.yaml - Auto-generated 2026-12-01T10:22:00+00:00
+# checksums.yaml - Auto-generated 2026-12-02T10:03:12+00:00
 # Run: ./scripts/lib/security.sh --update-checksums
 
 installers:
@@ -28,7 +28,7 @@ installers:
 
   uv:
     url: "https://astral.sh/uv/install.sh"
-    sha256: "51781aafe6950cc659f79873e1bdca55fbb9da6e0ef650bf98093a0f0aaaf453"
+    sha256: "7652f135d4710dcc40f4b243598d94a72b4f13bad3115ce560d66240fb6681a5"
 
   ntm:
     url: "https://raw.githubusercontent.com/Dicklesworthstone/ntm/main/install.sh"
@@ -44,7 +44,7 @@ installers:
 
   ubs:
     url: "https://raw.githubusercontent.com/Dicklesworthstone/ultimate_bug_scanner/master/install.sh"
-    sha256: "56188f15df0a1b57f390af93cb98ad15ab7f7fb412ae0c1a9e2f467dca41eb39"
+    sha256: "b61447e5fc0173320b1fa820877cf086c9a917ef2217ac5813d2e8c8ba4e3fb5"
 
   slb:
     url: "https://raw.githubusercontent.com/Dicklesworthstone/simultaneous_launch_button/main/scripts/install.sh"
